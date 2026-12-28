@@ -1,0 +1,8 @@
+GameProject {
+ ID "DynamicStormAvionicsAlert"
+ GUID "6B34F784DC7F84FE"
+ TITLE "Dynamic Storm - Avionics Alert"
+ Dependencies {
+  "6B275483D337332D" "58D0FB3206B6F859"
+ }
+}

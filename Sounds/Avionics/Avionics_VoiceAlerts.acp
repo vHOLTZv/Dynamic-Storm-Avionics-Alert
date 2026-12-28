@@ -1,0 +1,1165 @@
+AudioClass {
+ sounds {
+  SoundClass "4101" {
+   id 4101
+   name "SOUND_AVIONICS_BEEP_RU"
+   version 5
+   tl 416 0
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3101:65" {
+       id 3101
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4102" {
+   id 4102
+   name "SOUND_AVIONICS_BEEP_EN"
+   version 5
+   tl 416 144
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3102:65" {
+       id 3102
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4103" {
+   id 4103
+   name "SOUND_AVIONICS_RU_TERRAIN_PULLUP"
+   version 5
+   tl 416 288
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3103:65" {
+       id 3103
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4104" {
+   id 4104
+   name "SOUND_AVIONICS_RU_SINK_RATE"
+   version 5
+   tl 416 432
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3104:65" {
+       id 3104
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4105" {
+   id 4105
+   name "SOUND_AVIONICS_RU_OVERSPEED"
+   version 5
+   tl 416 576
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3105:65" {
+       id 3105
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4106" {
+   id 4106
+   name "SOUND_AVIONICS_RU_MINIMUMS"
+   version 5
+   tl 416 720
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3106:65" {
+       id 3106
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4107" {
+   id 4107
+   name "SOUND_AVIONICS_RU_LOW_ROTOR"
+   version 5
+   tl 416 864
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3107:65" {
+       id 3107
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4108" {
+   id 4108
+   name "SOUND_AVIONICS_RU_ENGINE_OVERHEAT"
+   version 5
+   tl 416 1008
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3108:65" {
+       id 3108
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4109" {
+   id 4109
+   name "SOUND_AVIONICS_EN_TERRAIN_PULLUP"
+   version 5
+   tl 416 1152
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3109:65" {
+       id 3109
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4110" {
+   id 4110
+   name "SOUND_AVIONICS_EN_SINK_RATE"
+   version 5
+   tl 416 1296
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3110:65" {
+       id 3110
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4111" {
+   id 4111
+   name "SOUND_AVIONICS_EN_OVERSPEED"
+   version 5
+   tl 416 1440
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3111:65" {
+       id 3111
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4112" {
+   id 4112
+   name "SOUND_AVIONICS_EN_MINIMUMS"
+   version 5
+   tl 416 1584
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3112:65" {
+       id 3112
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4113" {
+   id 4113
+   name "SOUND_AVIONICS_EN_LOW_ROTOR"
+   version 5
+   tl 416 1728
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3113:65" {
+       id 3113
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+  SoundClass "4114" {
+   id 4114
+   name "SOUND_AVIONICS_EN_ENGINE_OVERHEAT"
+   version 5
+   tl 416 1872
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "10252:1" {
+       id 10252
+       port 1
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3114:65" {
+       id 3114
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   outState 22539
+   outStatePort 16391
+   noInAudible 0
+  }
+ }
+ mixers {
+  MixerClass "22539" {
+   id 22539
+   name "OutputState"
+   version 4
+   tl 768 864
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:16391" {
+     id 16391
+     links {
+      ConnectionClass "4101:65" {
+       id 4101
+       port 65
+      }
+      ConnectionClass "4102:65" {
+       id 4102
+       port 65
+      }
+      ConnectionClass "4103:65" {
+       id 4103
+       port 65
+      }
+      ConnectionClass "4104:65" {
+       id 4104
+       port 65
+      }
+      ConnectionClass "4105:65" {
+       id 4105
+       port 65
+      }
+      ConnectionClass "4106:65" {
+       id 4106
+       port 65
+      }
+      ConnectionClass "4107:65" {
+       id 4107
+       port 65
+      }
+      ConnectionClass "4108:65" {
+       id 4108
+       port 65
+      }
+      ConnectionClass "4109:65" {
+       id 4109
+       port 65
+      }
+      ConnectionClass "4110:65" {
+       id 4110
+       port 65
+      }
+      ConnectionClass "4111:65" {
+       id 4111
+       port 65
+      }
+      ConnectionClass "4112:65" {
+       id 4112
+       port 65
+      }
+      ConnectionClass "4113:65" {
+       id 4113
+       port 65
+      }
+      ConnectionClass "4114:65" {
+       id 4114
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    32 0
+   }
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+   visiblePorts {
+    16391
+   }
+  }
+ }
+ constants {
+  ConstantClass "10252" {
+   id 10252
+   name "Constant_Trigger"
+   version 5
+   tl 144 -160
+   "Constant values" {
+    IOPConstantsValueClass Trigger {
+     Key "Trigger"
+     Value 1
+     Port 1
+    }
+   }
+  }
+ }
+ shaders {
+  ShaderClass "3101" {
+   id 3101
+   name "Shader_Beep_RU"
+   version 5
+   tl 80 0
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24101:65" {
+       id 24101
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3102" {
+   id 3102
+   name "Shader_Beep_EN"
+   version 5
+   tl 80 144
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24102:65" {
+       id 24102
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3103" {
+   id 3103
+   name "Shader_RU_TerrainPullUp"
+   version 5
+   tl 80 288
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24103:65" {
+       id 24103
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3104" {
+   id 3104
+   name "Shader_RU_SinkRate"
+   version 5
+   tl 80 432
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24104:65" {
+       id 24104
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3105" {
+   id 3105
+   name "Shader_RU_Overspeed"
+   version 5
+   tl 80 576
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24105:65" {
+       id 24105
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3106" {
+   id 3106
+   name "Shader_RU_Minimums"
+   version 5
+   tl 80 720
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24106:65" {
+       id 24106
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3107" {
+   id 3107
+   name "Shader_RU_LowRotor"
+   version 5
+   tl 80 864
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24107:65" {
+       id 24107
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3108" {
+   id 3108
+   name "Shader_RU_EngineOverheat"
+   version 5
+   tl 80 1008
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24108:65" {
+       id 24108
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3109" {
+   id 3109
+   name "Shader_EN_TerrainPullUp"
+   version 5
+   tl 80 1152
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24109:65" {
+       id 24109
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3110" {
+   id 3110
+   name "Shader_EN_SinkRate"
+   version 5
+   tl 80 1296
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24110:65" {
+       id 24110
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3111" {
+   id 3111
+   name "Shader_EN_Overspeed"
+   version 5
+   tl 80 1440
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24111:65" {
+       id 24111
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3112" {
+   id 3112
+   name "Shader_EN_Minimums"
+   version 5
+   tl 80 1584
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24112:65" {
+       id 24112
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3113" {
+   id 3113
+   name "Shader_EN_LowRotor"
+   version 5
+   tl 80 1728
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24113:65" {
+       id 24113
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+  ShaderClass "3114" {
+   id 3114
+   name "Shader_EN_EngineOverheat"
+   version 5
+   tl 80 1872
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "12316:65" {
+       id 12316
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24114:65" {
+       id 24114
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   ITD 0
+  }
+ }
+ banks_local {
+  BankLocalClass "24101" {
+   id 24101
+   name "Bank_Beep_RU"
+   version 7
+   tl -416 0
+   Volume -10
+   "Loop count" 1
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{6A5000BE907EFD34}Sounds/Vehicles/Helicopters/Mi-8MT/Samples/WarningVoiceLines/Vehicles_Mi-8MT_WarningBeep_LP.wav"
+    }
+   }
+  }
+  BankLocalClass "24102" {
+   id 24102
+   name "Bank_Beep_EN"
+   version 7
+   tl -416 144
+   Volume -10
+   "Loop count" 1
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{4227476DDA23F424}Sounds/Vehicles/Helicopters/UH1H/Samples/Warnings/Vehicles_UH1H_Warning_GearBox.wav"
+    }
+   }
+  }
+  BankLocalClass "24103" {
+   id 24103
+   name "Bank_RU_TerrainPullUp"
+   version 7
+   tl -416 288
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{DB08483043B7E3E7}Sounds/Avionics/RU/Samples/RU_Avionics_TerrainPullUp.wav"
+    }
+   }
+  }
+  BankLocalClass "24104" {
+   id 24104
+   name "Bank_RU_SinkRate"
+   version 7
+   tl -416 432
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{3C9C003AC992EF18}Sounds/Avionics/RU/Samples/RU_Avionics_SinkRate.wav"
+    }
+   }
+  }
+  BankLocalClass "24105" {
+   id 24105
+   name "Bank_RU_Overspeed"
+   version 7
+   tl -416 576
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{05CFD1BA36D28016}Sounds/Avionics/RU/Samples/RU_Avionics_Overspeed.wav"
+    }
+   }
+  }
+  BankLocalClass "24106" {
+   id 24106
+   name "Bank_RU_Minimums"
+   version 7
+   tl -416 720
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{59F7EB9CDB4DF241}Sounds/Avionics/RU/Samples/RU_Avionics_Minimums.wav"
+    }
+   }
+  }
+  BankLocalClass "24107" {
+   id 24107
+   name "Bank_RU_LowRotor"
+   version 7
+   tl -416 864
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{5D69C984332E56E3}Sounds/Avionics/RU/Samples/RU_Avionics_LowRotor.wav"
+    }
+   }
+  }
+  BankLocalClass "24108" {
+   id 24108
+   name "Bank_RU_EngineOverheat"
+   version 7
+   tl -416 1008
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{6363596DBA7C0727}Sounds/Avionics/RU/Samples/RU_Avionics_EngineOverheat.wav"
+    }
+   }
+  }
+  BankLocalClass "24109" {
+   id 24109
+   name "Bank_EN_TerrainPullUp"
+   version 7
+   tl -416 1152
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{3A99F201F9F46DCB}Sounds/Avionics/EN/Samples/EN_Avionics_TerrainPullUp.wav"
+    }
+   }
+  }
+  BankLocalClass "24110" {
+   id 24110
+   name "Bank_EN_SinkRate"
+   version 7
+   tl -416 1296
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{4016F7A38224D669}Sounds/Avionics/EN/Samples/EN_Avionics_SinkRate.wav"
+    }
+   }
+  }
+  BankLocalClass "24111" {
+   id 24111
+   name "Bank_EN_Overspeed"
+   version 7
+   tl -416 1440
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{242F692BC9626B69}Sounds/Avionics/EN/Samples/EN_Avionics_Overspeed.wav"
+    }
+   }
+  }
+  BankLocalClass "24112" {
+   id 24112
+   name "Bank_EN_Minimums"
+   version 7
+   tl -416 1584
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{257D1C0590FBCB30}Sounds/Avionics/EN/Samples/EN_Avionics_Minimums.wav"
+    }
+   }
+  }
+  BankLocalClass "24113" {
+   id 24113
+   name "Bank_EN_LowRotor"
+   version 7
+   tl -416 1728
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{21E33E1D78986F92}Sounds/Avionics/EN/Samples/EN_Avionics_LowRotor.wav"
+    }
+   }
+  }
+  BankLocalClass "24114" {
+   id 24114
+   name "Bank_EN_EngineOverheat"
+   version 7
+   tl -416 1872
+   Volume -6
+   "Termination Fade Out" 120
+   Samples {
+    AudioBankSampleClass {
+     Filename "{50AC9F16E6854388}Sounds/Avionics/EN/Samples/EN_Avionics_EngineOverheat.wav"
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "12316" {
+   id 12316
+   name "Spatiality_2D"
+   version 5
+   tl -128 -160
+  }
+ }
+ version 2
+}

@@ -1,0 +1,34 @@
+# Enfusion / Arma Reforger Workbench generated caches & databases
+resourceDatabase.rdb
+*.rdb
+*.rdb-journal
+*.rdb-shm
+*.rdb-wal
+.enfusion/
+.workbench/
+cache/
+Cache/
+logs/
+Logs/
+profile/
+worlds/
+Worlds/
+DynamicStorm_ClientSettings.json
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.dmp
+*.mdmp
+*.pak
+*.mp3
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
